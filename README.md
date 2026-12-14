@@ -1,4 +1,4 @@
-# VibraSense V1.0
+## VibraSense V1.0
 
 ## Experimental Characterization of Low-Cost Passive Vibration Isolation Using Recycled Elastomeric Materials and Smartphone-Based Accelerometry
 
