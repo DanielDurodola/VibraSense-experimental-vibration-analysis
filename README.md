@@ -2,6 +2,8 @@
 
 ## Experimental Characterization of Low-Cost Passive Vibration Isolation Using Recycled Elastomeric Materials and Smartphone-Based Accelerometry
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25211368.svg)](https://doi.org/10.5281/zenodo.25211368)
+
 ![Research](https://img.shields.io/badge/Research-Experimental_Physics-blue)
 ![Python](https://img.shields.io/badge/Python-Scientific_Computing-yellow)
 ![Trials](https://img.shields.io/badge/Experimental_Trials-12-green)
@@ -15,6 +17,13 @@
 
 **Research Areas:** Experimental Physics, Scientific Instrumentation, Mechanical Vibrations, Computational Physics and Digital Signal Processing.
 
+
+**Research Archive:** [Zenodo](https://doi.org/10.5281/zenodo.25211368)  
+**DOI:** [10.5281/zenodo.25211368](https://doi.org/10.5281/zenodo.25211368)  
+**Publication Type:** Research Preprint  
+**Publisher:** Zenodo  
+**Research Version:** v1.0.0  
+**Publication Year:** 2026
 ---
 
 ## 1. Abstract
@@ -450,6 +459,42 @@ Although the tested configuration did not achieve vibration attenuation, the fin
 The project establishes a reproducible foundation for continued research in experimental physics, mechanical vibrations and accessible scientific instrumentation.
 
 ---
+
+## Citation
+
+If you use the experimental datasets, computational methodology, scientific figures or findings from VibraSense, please cite:
+
+Durodola, D. O. (2026). *VibraSense: Experimental Characterization of Low-Cost Passive Vibration Isolation Using Recycled Elastomeric Materials and Smartphone-Based Accelerometry*. Zenodo.
+
+**DOI:** https://doi.org/10.5281/zenodo.25211368
+
+### BibTeX
+
+```bibtex
+@misc{durodola2026vibrasense,
+  author    = {Durodola, Daniel Olasunkanmi},
+  title     = {VibraSense: Experimental Characterization of Low-Cost Passive Vibration Isolation Using Recycled Elastomeric Materials and Smartphone-Based Accelerometry},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25211368},
+  url       = {https://doi.org/10.5281/zenodo.25211368}
+}
+## 4. Data and code availability
+
+Place this immediately after the citation section.
+
+```markdown
+## Data and Code Availability
+
+The VibraSense research preprint is publicly archived on Zenodo to promote scientific transparency, accessibility and reproducibility.
+
+The supporting experimental datasets, computational source code, statistical results and scientific visualizations are available through this GitHub repository.
+
+**Permanent Research Archive:** [Zenodo](https://doi.org/10.5281/zenodo.25211368)
+
+**DOI:** 10.5281/zenodo.25211368
+
+This work is an independent experimental research preprint and has not undergone formal peer review.
 
 ## 18. References
 
